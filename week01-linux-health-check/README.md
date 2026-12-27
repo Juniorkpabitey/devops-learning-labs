@@ -1,4 +1,3 @@
-cat << 'EOF' > week01-linux-health-check/README.md
 # Week 1: Linux Server Health Check Script
 
 A Bash automation script that collects key Linux system metrics (uptime, memory, root disk usage, top memory processes), checks an HTTP endpoint's availability, and logs results to `health_report.log`.
